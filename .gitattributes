@@ -1,0 +1,32 @@
+# Normalizacion de fin de linea
+* text=auto
+
+*.cs      text diff=csharp
+*.unity   text
+*.asset   text
+*.prefab  text
+*.mat     text
+*.meta    text
+*.json    text
+*.md      text
+
+# Binarios: no intentar diff ni merge
+*.fbx     binary
+*.obj     binary
+*.blend   binary
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.tga     binary
+*.psd     binary
+*.tif     binary
+*.exr     binary
+*.hdr     binary
+*.dds     binary
+*.wav     binary
+*.mp3     binary
+*.ogg     binary
+*.ttf     binary
+*.otf     binary
+*.dll     binary
+*.unitypackage binary
